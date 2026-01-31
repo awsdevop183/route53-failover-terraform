@@ -112,4 +112,4 @@ terraform destroy
 
 ## 🎥 Video Tutorial
 
-Watch the full tutorial: [YouTube Link]
+Watch the full tutorial: https://youtu.be/mxiacWDiJoM
